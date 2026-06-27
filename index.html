@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Alex Wu's Minecraft-inspired software engineering portfolio.">
+    <title>Alex Wu | Software Engineer</title>
+    <link rel="icon" href="assets/block-portrait.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="world-sky" aria-hidden="true">
+      <span class="sun"></span>
+      <span class="cloud cloud-a"></span>
+      <span class="cloud cloud-b"></span>
+      <span class="cloud cloud-c"></span>
+    </div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Alex Wu home">
+        <span class="brand-block"></span>
+        <span>Alex Wu</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Portfolio sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow">Player Profile</p>
+          <h1>Alex Wu</h1>
+          <p class="hero-text">
+            I am a Computer Science and Business student at the University of British Columbia with software engineering experience at Microsoft,
+            SAP, Meta/HCLTech, SupportingLines, and PLAI. I enjoy backend reliability, developer tooling, data
+            platforms, and full-stack products that make complex work easier.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="btn btn-primary" href="#projects">View Builds</a>
+            <a class="btn btn-secondary" href="mailto:alexwu120203@gmail.com">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="player-card" aria-label="Portfolio status card">
+          <div class="avatar-scene">
+            <img src="assets/block-portrait.png" alt="Pixel-art avatar placeholder inspired by block-building games.">
+          </div>
+          <div class="stats-grid">
+            <div>
+              <span>Current</span>
+              <strong>Microsoft</strong>
+            </div>
+            <div>
+              <span>School</span>
+              <strong>UBC</strong>
+            </div>
+            <div>
+              <span>Location</span>
+              <strong>Vancouver,BC</strong>
+            </div>
+            <div>
+              <span>Graduation</span>
+              <strong>May 2027</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="impact-strip" aria-labelledby="impact-title">
+        <div class="impact-heading">
+          <p class="eyebrow">Impact Blocks</p>
+          <h2 id="impact-title">Notable Internship Impacts</h2>
+        </div>
+
+        <div class="quick-bar" aria-label="Portfolio highlights">
+          <div>
+            <span class="metric">10+</span>
+            <span>Data sources unified</span>
+          </div>
+          <div>
+            <span class="metric">1,000+</span>
+            <span>Developers supported</span>
+          </div>
+          <div>
+            <span class="metric">80%</span>
+            <span>Report processing reduction</span>
+          </div>
+          <div>
+            <span class="metric">6-8h</span>
+            <span>Weekly triage time saved</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Base Camp</p>
+          <h2>About</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I work across distributed systems, cloud infrastructure, developer experience, AI workflows, and frontend
+            product surfaces. My favorite projects combine pragmatic engineering with clear user impact.
+          </p>
+          <p>
+            At UBC, I am completing a Bachelor of Computer Science and Business through co-op, with coursework in
+            distributed and parallel computing, computer networking, relational databases, and operating systems.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-band" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Quest Log</p>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="quest">
+            <div class="quest-icon diamond-block" aria-hidden="true"></div>
+            <div>
+              <div class="quest-topline">
+                <h3>Microsoft</h3>
+                <span>Jun 2026 - Present</span>
+              </div>
+              <p class="quest-place">Software Engineer Intern | Redmond, WA</p>
+              <p>
+                Engineering a unified error visibility and reliability platform for Microsoft Data Galaxy, routing
+                failure signals from 10+ disconnected data sources into a centralized incident workflow.
+              </p>
+              <ul>
+                <li>Built a Python observability pipeline with standardized Kusto-backed event schemas.</li>
+                <li>Developed a deterministic correlator using sliding windows, union-find, stack hashes, and dependencies.</li>
+                <li>Implemented domain-level SLO tracking, weekly digests, and postmortem auto-drafting workflows.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="quest">
+            <div class="quest-icon redstone-block" aria-hidden="true"></div>
+            <div>
+              <div class="quest-topline">
+                <h3>SAP</h3>
+                <span>May 2025 - Dec 2025</span>
+              </div>
+              <p class="quest-place">Software Engineer Intern | Vancouver, BC</p>
+              <p>
+                Maintained CI/CD systems and improved developer visibility across GitHub and Gerrit for 1,000+
+                internal developers.
+              </p>
+              <ul>
+                <li>Enhanced a VS Code extension with TypeScript to track commit statuses.</li>
+                <li>Integrated a LangChain workflow that cut feature-toggle cleanup from 10+ hours to under 5 minutes.</li>
+                <li>Centralized documentation in Amazon S3, saving about 20 minutes per feature update.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="quest">
+            <div class="quest-icon iron-block" aria-hidden="true"></div>
+            <div>
+              <div class="quest-topline">
+                <h3>Meta / HCLTech</h3>
+                <span>May 2024 - Dec 2024</span>
+              </div>
+              <p class="quest-place">Software Engineer Intern | Vancouver, BC</p>
+              <p>
+                Worked as a contingent worker on Meta's Silicon Validation team, automating validation for MTIA chips
+                and improving visibility into ASIC emulator test coverage.
+              </p>
+              <ul>
+                <li>Maintained Python and C++ testing frameworks for silicon validation.</li>
+                <li>Built Python and Presto SQL dashboards that reduced triaging by 6-8 hours per week.</li>
+                <li>Integrated testing pipelines with internal web services using GraphQL and Hack functions.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="quest">
+            <div class="quest-icon grass-block" aria-hidden="true"></div>
+            <div>
+              <div class="quest-topline">
+                <h3>SupportingLines</h3>
+                <span>Jan 2024 - Apr 2024</span>
+              </div>
+              <p class="quest-place">Software Engineer Intern | Vancouver, BC</p>
+              <p>
+                Built real-time reporting and serverless automation for client dashboards serving 500+ users across
+                100+ client teams.
+              </p>
+              <ul>
+                <li>Implemented WebSockets in a Next.js dashboard to stream live report data.</li>
+                <li>Reduced manual report processing by 80% using Python, Qualtrics API, Google Cloud Functions, and GCP buckets.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="quest">
+            <div class="quest-icon plai-block" aria-hidden="true"></div>
+            <div>
+              <div class="quest-topline">
+                <h3>Pacific Laboratory for Artificial Intelligence (PLAI)</h3>
+                <span>Sep 2023 - Dec 2023</span>
+              </div>
+              <p class="quest-place">Research Assistant - PLAICraft | Vancouver, BC</p>
+              <p>
+                Assisted graduate students with PLAICraft, a custom Minecraft server built to collect large-scale
+                gameplay data for training a denoising diffusion probabilistic model.
+              </p>
+              <ul>
+                <li>Helped develop a Java and AWS server pipeline that collected 10,000+ hours of recorded gameplay.</li>
+                <li>Reduced login latency from 9 seconds to 3 seconds with a cloud-connected Minecraft mod using AWS Lambda and DynamoDB.</li>
+                <li>Boosted training throughput by 60% with a PyTorch Dataset and DataLoader pipeline streaming gameplay data from Amazon S3.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band projects" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Build Showcase</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-image biome-end" role="img" aria-label="Purple and gold pixel landscape for TypeTalk"></div>
+            <div class="project-content">
+              <h3>TypeTalk</h3>
+              <p>
+                An AI chatbot powered by AWS Bedrock that lets users interact with 16 MBTI-based personalities.
+              </p>
+              <div class="tag-row">
+                <span>Claude AI</span>
+                <span>AWS Bedrock</span>
+                <span>Lambda</span>
+                <span>Next.js</span>
+                <span>FastAPI</span>
+              </div>
+              <a class="text-link" href="https://devpost.com/software/cic-hackathon-2024" target="_blank" rel="noreferrer">Open project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image biome-medifi" role="img" aria-label="Blue and white pixel hospital dashboard landscape for Medifi"></div>
+            <div class="project-content">
+              <h3>Medifi</h3>
+              <p>
+                A hospital operations dashboard using MappedIn's SDK for patient tracking and optimal pathing for
+                hospital workers. Optimized a 15+ component React app, reducing prop drilling by 80%.
+              </p>
+              <div class="tag-row">
+                <span>MappedIn SDK</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>TypeScript</span>
+              </div>
+              <a class="text-link" href="https://devpost.com/software/medifi-qc4b9e" target="_blank" rel="noreferrer">Open project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image biome-court" role="img" aria-label="Orange and blue pixel court landscape for NBA simulator"></div>
+            <div class="project-content">
+              <h3>NBA Fantasy Draft Simulator</h3>
+              <p>
+                A terminal and GUI-based Java application applying object-oriented design patterns, including Singleton.
+              </p>
+              <div class="tag-row">
+                <span>Java</span>
+                <span>Java Swing</span>
+                <span>JUnit 5</span>
+                <span>OOD</span>
+              </div>
+              <a class="text-link" href="https://github.com/alexwu02/NBA-Fantasy-Draft-Simulator" target="_blank" rel="noreferrer">Open GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image biome-community" role="img" aria-label="Green and blue pixel community landscape"></div>
+            <div class="project-content">
+              <h3>UBC Community Builds</h3>
+              <p>
+                Full-stack development work for UBC UX Hub and Enactus UBC, including Stripe API integrations,
+                Next.js experiences, and Vercel deployments.
+              </p>
+              <div class="tag-row">
+                <span>Next.js</span>
+                <span>Stripe API</span>
+                <span>Vercel</span>
+                <span>Product</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://www.ubcuxhub.ca/" target="_blank" rel="noreferrer">UX Hub</a>
+                <a class="text-link" href="https://enactusubc.ca/" target="_blank" rel="noreferrer">Enactus</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band inventory" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Inventory</p>
+          <h2>Skills</h2>
+        </div>
+
+        <div class="inventory-columns">
+          <article class="inventory-panel">
+            <h3>Languages</h3>
+            <div class="inventory-grid" aria-label="Languages">
+              <span class="slot">Python</span>
+              <span class="slot">Go</span>
+              <span class="slot">TypeScript</span>
+              <span class="slot">JavaScript</span>
+              <span class="slot">Java</span>
+              <span class="slot">C++</span>
+              <span class="slot">C</span>
+              <span class="slot">SQL</span>
+              <span class="slot">Bash</span>
+            </div>
+          </article>
+
+          <article class="inventory-panel">
+            <h3>Frameworks</h3>
+            <div class="inventory-grid" aria-label="Frameworks">
+              <span class="slot">React</span>
+              <span class="slot">Next.js</span>
+              <span class="slot">Flask</span>
+              <span class="slot">Spark</span>
+              <span class="slot">Kafka</span>
+              <span class="slot">PyTorch</span>
+              <span class="slot">LangChain</span>
+              <span class="slot">Node.js</span>
+              <span class="slot">Express</span>
+              <span class="slot">Jest</span>
+            </div>
+          </article>
+
+          <article class="inventory-panel">
+            <h3>Tools</h3>
+            <div class="inventory-grid" aria-label="Tools">
+              <span class="slot">AWS</span>
+              <span class="slot">GCP</span>
+              <span class="slot">MongoDB</span>
+              <span class="slot">Jenkins</span>
+              <span class="slot">Docker</span>
+              <span class="slot">Git</span>
+              <span class="slot">Terraform</span>
+              <span class="slot">GraphQL</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band achievements" id="achievements">
+        <div class="section-heading">
+          <p class="eyebrow">Advancements</p>
+          <h2>Selected Impact</h2>
+        </div>
+
+        <div class="achievement-list">
+          <article>
+            <span class="achievement-badge">01</span>
+            <div>
+              <h3>Reliability Platform Builder</h3>
+              <p>Unified disconnected failure signals into centralized incident workflows for Microsoft Data Galaxy.</p>
+            </div>
+          </article>
+          <article>
+            <span class="achievement-badge">02</span>
+            <div>
+              <h3>Developer Tooling Improver</h3>
+              <p>Improved CI/CD visibility and documentation workflows for large internal engineering audiences.</p>
+            </div>
+          </article>
+          <article>
+            <span class="achievement-badge">03</span>
+            <div>
+              <h3>Automation Miner</h3>
+              <p>Turned manual reporting and cleanup work into automated workflows with measurable time savings.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-band" id="contact">
+        <div>
+          <p class="eyebrow">Spawn Point</p>
+          <h2>Let's Build Something</h2>
+          <p>
+            Reach out for software engineering roles, technical collaborations, or project conversations.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:alexwu120203@gmail.com">Email</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/alexwu02/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://github.com/alexwu02" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn btn-secondary" href="assets/alex-wu-resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built in Creative Mode by Alex Wu.</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
